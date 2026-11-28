@@ -11,8 +11,20 @@ agent-skills/
 └── skills/
     ├── backend-architecture/
     │   └── SKILL.md                     # Layered MVC / DI / DTO / Controller-Service-Repository
-    └── durable-workflows-and-agents/
-        └── SKILL.md                     # Idempotency, bounded loops, checkpoints, HITL breakpoints
+    ├── database-and-migrations/
+    │   └── SKILL.md                     # Zero-downtime migrations, N+1/index hygiene, pooling, vector DBs
+    ├── docker-and-production-ops/
+    │   └── SKILL.md                     # Multi-stage builds, non-root, healthchecks, observability
+    ├── durable-workflows-and-agents/
+    │   └── SKILL.md                     # Idempotency, bounded loops, checkpoints, HITL breakpoints
+    ├── event-driven-and-messaging/
+    │   └── SKILL.md                     # Outbox pattern, versioned events, Kafka/RabbitMQ, DLQs
+    ├── ml-and-cv-pipelines/
+    │   └── SKILL.md                     # Dataset splits, bbox invariants, ONNX parity, inference serving
+    ├── nextjs-react-engineering/
+    │   └── SKILL.md                     # Server/Client boundaries, waterfalls, hydration, actions
+    └── security-and-auth-review/
+        └── SKILL.md                     # IDOR/BOLA prevention, webhooks, presigned uploads, AI safety
 ```
 
 ## How Antigravity Discovers These by Default
